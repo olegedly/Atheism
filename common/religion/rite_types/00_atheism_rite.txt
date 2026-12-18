@@ -5,8 +5,8 @@
 	icon = atheism
 
 	tenets = {
-		tenet_legalism
-		tenet_adaptive
-		tenet_sanctity_of_nature
+		tenet_warmonger
+		tenet_pentarchy
+		tenet_carnal_exaltation
 	}
 }

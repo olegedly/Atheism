@@ -1,0 +1,72 @@
+﻿# Game start: make every Atheist player and Atheist ruler know all tenets.
+on_game_start_after_lobby = {
+	on_actions = {
+		atheism_game_start_all_tenets
+	}
+}
+
+atheism_game_start_all_tenets = {
+	effect = {
+		every_player = {
+			atheism_grant_all_tenets_effect = yes
+		}
+		every_ruler = {
+			atheism_grant_all_tenets_effect = yes
+		}
+	}
+}
+
+# Conversion into Atheism.
+on_faith_conversion = {
+	on_actions = {
+		atheism_faith_conversion_all_tenets
+	}
+}
+
+atheism_faith_conversion_all_tenets = {
+	effect = {
+		atheism_grant_all_tenets_effect = yes
+	}
+}
+
+# Characters created outside of birth, including Ruler Designer characters.
+on_character_created = {
+	on_actions = {
+		atheism_character_created_all_tenets
+	}
+}
+
+atheism_character_created_all_tenets = {
+	effect = {
+		atheism_grant_all_tenets_effect = yes
+	}
+}
+
+# Newborn children.
+on_birth_child = {
+	on_actions = {
+		atheism_birth_all_tenets
+	}
+}
+
+atheism_birth_all_tenets = {
+	effect = {
+		scope:child = {
+			atheism_grant_all_tenets_effect = yes
+		}
+	}
+}
+
+# Safety net, particularly for characters in existing saves or those converted
+# by effects that bypass the usual conversion on_action.
+yearly_playable_pulse = {
+	on_actions = {
+		atheism_yearly_all_tenets
+	}
+}
+
+atheism_yearly_all_tenets = {
+	effect = {
+		atheism_grant_all_tenets_effect = yes
+	}
+}

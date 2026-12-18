@@ -1,0 +1,41 @@
+﻿# Root: character.
+# Gives the character knowledge of every religious tenet, and makes sure the
+# character's faith knows every tenet as well (where it does not already have
+# a stronger status such as permitted or a core tenet).
+atheism_grant_all_tenets_effect = {
+	if = {
+		limit = {
+			faith.religion = religion:atheism_religion
+		}
+		save_temporary_scope_as = atheism_tenet_learner
+		every_character_tenet = {
+			save_temporary_scope_as = atheism_learner_tenet
+			scope:atheism_tenet_learner = {
+				if = {
+					limit = {
+						NOT = {
+							knows_tenet = scope:atheism_learner_tenet
+						}
+					}
+					add_known_tenet = scope:atheism_learner_tenet
+				}
+				if = {
+					limit = {
+						faith.main_rite = {
+							has_tenet_status = {
+								tenet = scope:atheism_learner_tenet
+								status = unknown
+							}
+						}
+					}
+					faith = {
+						set_tenet_status = {
+							tenet = scope:atheism_learner_tenet
+							status = known
+						}
+					}
+				}
+			}
+		}
+	}
+}
