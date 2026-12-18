@@ -6,7 +6,7 @@
 
 	tenets = {
 		tenet_warmonger
-		tenet_pentarchy
-		tenet_carnal_exaltation
+		tenet_household_gods
+		tenet_be_fruitful_and_multiply
 	}
 }

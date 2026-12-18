@@ -17,9 +17,9 @@
 			tenet_armed_pilgrimages
 			tenet_asceticism
 			tenet_astrology
-			tenet_be_fruitful_and_multiply
 			tenet_benevolent_governance
 			tenet_bhakti
+			tenet_carnal_exaltation
 			tenet_celestial_hierarchy
 			tenet_christian_syncretism
 			tenet_communal_identity
@@ -46,7 +46,6 @@
 			tenet_hedonistic
 			tenet_hesychasm
 			tenet_holy_myron
-			tenet_household_gods
 			tenet_human_sacrifice
 			tenet_hyperdulia
 			tenet_inner_journey
@@ -71,6 +70,7 @@
 			tenet_pacifism
 			tenet_pastoral_isolation
 			tenet_peace_of_god
+			tenet_pentarchy
 			tenet_philanthropia
 			tenet_polyamory
 			tenet_preservation

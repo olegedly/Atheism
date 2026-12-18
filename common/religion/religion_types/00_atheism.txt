@@ -5,8 +5,6 @@
 		piety_icon_group = "pagan"
 	}
 
-	main_holy_site = alexandria
-
 	doctrine = atheist_hostility_doctrine
 
 	# Main group

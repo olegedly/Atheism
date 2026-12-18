@@ -7,17 +7,4 @@
 		icon = atheism
 		graphical_faith = "pagan_gfx"
 	}
-
-	eminent_holy_sites = {
-		alexandria
-		baghdad
-		cordoba
-	}
-
-	holy_sites = {
-		rome
-		constantinople
-		jerusalem
-		toledo
-	}
 }
