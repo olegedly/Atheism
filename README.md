@@ -9,7 +9,7 @@ A Crusader Kings III mod that introduces **Atheism** as a playable religion of i
 - A custom **Atheist** theism doctrine in the main-group doctrine slot, plus an Atheist-friendly hostility profile.
 - An intrinsic Atheism trait granting `allow_adopt_any_holy_site`, so Atheist rulers can adopt holy sites venerated by other faiths without needing the Adaptability tenet, a shared faith, or syncretism.
 - The tenets **Warmonger**, **Household Gods**, and **Be Fruitful and Multiply**.
-- The doctrine profile requested for Atheism: Spiritual Head of Faith, Fundamentalist, encouraged pilgrimages, concubines, unrestricted marriage, dynastic kinslaying as a crime, virtuous witchcraft, criminal same-sex relations, accepted adultery, clerical recruitment, mummification, central sacraments, imperial anointment, no bastards, and accepted monasticism.
+- The doctrine profile requested for Atheism: Spiritual Head of Faith, Fundamentalist, encouraged pilgrimages, monogamy, unrestricted marriage, dynastic kinslaying as a crime, virtuous witchcraft, criminal same-sex relations, shunned adultery, clerical recruitment, mummification, central sacraments, imperial anointment, bastard legitimization, and accepted monasticism.
 - Knowledge of **every religious tenet and every religious doctrine in the game** for playable Atheist characters. The faith-level tenet list lives in `history/faiths/00_atheism.txt`; character-level tenet and doctrine knowledge is granted by hooks (game start, conversion, character creation, birth, and a yearly safety net), so it also follows Atheists converted after game start. Doctrine knowledge is character-level, matching how the Rite creation UI checks `knows_doctrine`.
 - **No default holy sites.** Atheism starts without a main holy site, eminent sites, or regular sites. Its rulers can adopt the holy sites of other faiths to build a sacred geography.
 - A patched copy of the vanilla holy-site decisions so independent Atheist secular rulers can adopt a holy site without a head of faith, clerical puppet, theocracy, or piety-level gate.
@@ -42,18 +42,18 @@ set_faith atheism
 | Clerical function | Recruitment |
 | Pluralism | Fundamentalist |
 | Gender | Equal |
-| Marriage | Concubinage |
+| Marriage | Monogamy |
 | Consanguinity | Unrestricted Marriage |
 | Pilgrimage | Encouraged |
 | Funeral | Mummification |
 | Sacraments | Central |
 | Coronation | Imperial Anointment |
-| Bastardry | No Bastards |
+| Bastardry | Bastard Legitimization |
 | Monasticism | Accepted |
 | Kinslaying | Dynastic is Criminal |
 | Witchcraft | Virtuous |
 | Same-sex relations | Criminal |
-| Adultery | Accepted |
+| Adultery | Shunned |
 | Holy site adoption | Any faith's holy sites (`allow_adopt_any_holy_site`) |
 
 ## File overview
