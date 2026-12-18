@@ -487,16 +487,10 @@ adopt_holy_site_decision = {
 	is_valid = {
 		save_temporary_scope_as = root
 
-		# Atheism has no head of faith by default. Its secular rulers may adopt
-		# holy sites without a clerical puppet, a theocracy, or high piety, and
-		# without needing to be independent.
-		OR = {
-			is_independent_ruler = yes
-			faith = {
-				religion = religion:atheism_religion
-			}
-		}
+		is_independent_ruler = yes
 
+		# Atheism has no head of faith by default. Its secular rulers may adopt
+		# holy sites without a clerical puppet, a theocracy, or high piety.
 		OR = {
 			can_manage_faith_holy_sites_trigger = yes
 			faith = {
@@ -575,12 +569,7 @@ adopt_holy_site_decision = {
 	}
 
 	ai_potential = {
-		OR = {
-			is_independent_ruler = yes
-			faith = {
-				religion = religion:atheism_religion
-			}
-		}
+		is_independent_ruler = yes
 		OR = {
 			can_manage_faith_holy_sites_trigger = yes
 			faith = {

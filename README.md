@@ -12,7 +12,7 @@ A Crusader Kings III mod that introduces **Atheism** as a playable religion of i
 - The doctrine profile requested for Atheism: Spiritual Head of Faith, Fundamentalist, encouraged pilgrimages, concubines, unrestricted marriage, dynastic kinslaying as a crime, virtuous witchcraft, criminal same-sex relations, accepted adultery, clerical recruitment, mummification, central sacraments, imperial anointment, no bastards, and accepted monasticism.
 - Knowledge of **every religious tenet in the game** for Atheist characters, both at the faith level and at the character level. The character-level grant is hooks-based (game start, conversion, character creation, birth, and a yearly safety net), so it also follows Atheists converted after game start.
 - **No default holy sites.** Atheism starts without a main holy site, eminent sites, or regular sites. Its rulers can adopt the holy sites of other faiths to build a sacred geography.
-- A patched copy of the vanilla holy-site decisions so Atheist secular rulers can adopt a holy site without a head of faith, clerical puppet, theocracy, piety-level gate, or independent-ruler gate.
+- A patched copy of the vanilla holy-site decisions so independent Atheist secular rulers can adopt a holy site without a head of faith, clerical puppet, theocracy, or piety-level gate.
 - A custom golden atom faith icon and matching doctrine icon.
 - English localization for all new religion, faith, rite, family, doctrine, and deity/terminology keys.
 
@@ -82,7 +82,7 @@ localization/english/atheism_l_english.yml
 
 - English localization is the only language included for now.
 - The custom theism doctrine is intentionally pickable by other religions too; it can later be restricted, expanded, or paired with a custom tenet/doctrine suite.
-- Holy-site adoption for Atheists waives the faith-management requirement (no clerical puppet, theocracy, or piety-level 4 gate) and the independent-ruler requirement. The ruler still must control the site's county (or have a vassal hold it), the county must follow Atheism, the site must be active, and the normal kingdom/site-cap/piety cost/cooldown rules apply.
+- Holy-site adoption for Atheists waives the faith-management requirement (no clerical puppet, theocracy, or piety-level 4 gate). The ruler must still be independent, control the site's county (or have a vassal hold it), the county must follow Atheism, the site must be active, and the normal kingdom/site-cap/piety cost/cooldown rules apply.
 - **Creating a head of faith** depends on having at least one holy site of Atheism controlled by a faithful holder, plus medium piety. Because Atheism starts with no sites, the intended sequence is: adopt a holy site first, then take By God Alone's **Create Head of Faith** decision.
 - Household Gods and Be Fruitful and Multiply normally have vanilla selection restrictions, but they are scripted directly as Atheism's core tenets and apply at game start.
 - The mod includes a modified copy of vanilla `common/decisions/50_holy_site_decisions.txt`. A future game patch or another mod editing the same file would need this override refreshed.
