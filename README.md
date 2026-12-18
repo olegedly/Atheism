@@ -10,7 +10,7 @@ A Crusader Kings III mod that introduces **Atheism** as a playable religion of i
 - An intrinsic Atheism trait granting `allow_adopt_any_holy_site`, so Atheist rulers can adopt holy sites venerated by other faiths without needing the Adaptability tenet, a shared faith, or syncretism.
 - The tenets **Warmonger**, **Household Gods**, and **Be Fruitful and Multiply**.
 - The doctrine profile requested for Atheism: Spiritual Head of Faith, Fundamentalist, encouraged pilgrimages, concubines, unrestricted marriage, dynastic kinslaying as a crime, virtuous witchcraft, criminal same-sex relations, accepted adultery, clerical recruitment, mummification, central sacraments, imperial anointment, no bastards, and accepted monasticism.
-- Knowledge of **every religious tenet in the game** for Atheist characters, both at the faith level and at the character level. The character-level grant is hooks-based (game start, conversion, character creation, birth, and a yearly safety net), so it also follows Atheists converted after game start.
+- Knowledge of **every religious tenet and every religious doctrine in the game** for playable Atheist characters. The faith-level tenet list lives in `history/faiths/00_atheism.txt`; character-level tenet and doctrine knowledge is granted by hooks (game start, conversion, character creation, birth, and a yearly safety net), so it also follows Atheists converted after game start. Doctrine knowledge is character-level, matching how the Rite creation UI checks `knows_doctrine`.
 - **No default holy sites.** Atheism starts without a main holy site, eminent sites, or regular sites. Its rulers can adopt the holy sites of other faiths to build a sacred geography.
 - A patched copy of the vanilla holy-site decisions so independent Atheist secular rulers can adopt a holy site without a head of faith, clerical puppet, theocracy, or piety-level gate.
 - A custom golden atom faith icon and matching doctrine icon.
@@ -87,4 +87,5 @@ localization/english/atheism_l_english.yml
 - Household Gods and Be Fruitful and Multiply normally have vanilla selection restrictions, but they are scripted directly as Atheism's core tenets and apply at game start.
 - The mod includes a modified copy of vanilla `common/decisions/50_holy_site_decisions.txt`. A future game patch or another mod editing the same file would need this override refreshed.
 - Additions to the doctrine/tenet setup generally require a **new game**; existing saves keep religion data that was already generated.
+- Character knowledge of tenets/doctrines is refreshed by the yearly playable pulse in existing saves; a new game or a character creation/conversion applies it immediately.
 - There are no spread mechanics, events, decisions, holy orders, or new holy sites yet.

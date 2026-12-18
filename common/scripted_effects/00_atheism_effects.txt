@@ -1,16 +1,18 @@
 ﻿# Root: character.
-# Gives the character knowledge of every religious tenet, and makes sure the
-# character's faith knows every tenet as well (where it does not already have
-# a stronger status such as permitted or a core tenet).
-atheism_grant_all_tenets_effect = {
+# Gives a playable Atheist character knowledge of every religious tenet and
+# doctrine, and makes sure the character's main rite knows every tenet as well
+# (where it does not already have a stronger status such as permitted or core).
+atheism_grant_all_religious_knowledge_effect = {
 	if = {
 		limit = {
 			faith.religion = religion:atheism_religion
+			is_playable_character = yes
 		}
-		save_temporary_scope_as = atheism_tenet_learner
+		save_temporary_scope_as = atheism_knowledge_learner
 		every_character_tenet = {
+			knowledge_filter = all
 			save_temporary_scope_as = atheism_learner_tenet
-			scope:atheism_tenet_learner = {
+			scope:atheism_knowledge_learner = {
 				if = {
 					limit = {
 						NOT = {
@@ -34,6 +36,20 @@ atheism_grant_all_tenets_effect = {
 							status = known
 						}
 					}
+				}
+			}
+		}
+		every_character_doctrine = {
+			knowledge_filter = all
+			save_temporary_scope_as = atheism_learner_doctrine
+			scope:atheism_knowledge_learner = {
+				if = {
+					limit = {
+						NOT = {
+							knows_doctrine = scope:atheism_learner_doctrine
+						}
+					}
+					add_known_doctrine = scope:atheism_learner_doctrine
 				}
 			}
 		}

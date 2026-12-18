@@ -8,10 +8,10 @@ on_game_start_after_lobby = {
 atheism_game_start_all_tenets = {
 	effect = {
 		every_player = {
-			atheism_grant_all_tenets_effect = yes
+			atheism_grant_all_religious_knowledge_effect = yes
 		}
 		every_ruler = {
-			atheism_grant_all_tenets_effect = yes
+			atheism_grant_all_religious_knowledge_effect = yes
 		}
 	}
 }
@@ -25,7 +25,7 @@ on_faith_conversion = {
 
 atheism_faith_conversion_all_tenets = {
 	effect = {
-		atheism_grant_all_tenets_effect = yes
+		atheism_grant_all_religious_knowledge_effect = yes
 	}
 }
 
@@ -38,7 +38,7 @@ on_character_created = {
 
 atheism_character_created_all_tenets = {
 	effect = {
-		atheism_grant_all_tenets_effect = yes
+		atheism_grant_all_religious_knowledge_effect = yes
 	}
 }
 
@@ -52,7 +52,7 @@ on_birth_child = {
 atheism_birth_all_tenets = {
 	effect = {
 		scope:child = {
-			atheism_grant_all_tenets_effect = yes
+			atheism_grant_all_religious_knowledge_effect = yes
 		}
 	}
 }
@@ -67,6 +67,6 @@ yearly_playable_pulse = {
 
 atheism_yearly_all_tenets = {
 	effect = {
-		atheism_grant_all_tenets_effect = yes
+		atheism_grant_all_religious_knowledge_effect = yes
 	}
 }
