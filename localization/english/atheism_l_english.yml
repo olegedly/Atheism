@@ -30,11 +30,6 @@
  special_doctrine_atheism_holy_sites_name:0 "Open Holy Sites"
  special_doctrine_atheism_holy_sites_desc:0 "Atheism recognizes no faith as holding an exclusive claim to a sacred place. Its adherents may adopt holy sites venerated by other faiths."
 
- atheism_adopt_holy_site_decision:0 "Adopt Holy Site"
- atheism_adopt_holy_site_decision_desc:0 "Adopt an existing holy site in your realm into Atheism. Atheists are not bound by the usual restrictions on which sacred places they may revere."
- atheism_adopt_holy_site_decision_tooltip:0 "Add the selected holy site to Atheism."
- atheism_adopt_holy_site_decision_confirm:0 "Adopt Holy Site"
-
  atheism_high_god_name:0 "Reason"
  atheism_high_god_name_2:0 "$atheism_high_god_name$"
  atheism_high_god_name_possessive:0 "Reason's"
