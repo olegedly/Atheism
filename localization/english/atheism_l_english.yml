@@ -10,8 +10,12 @@
  atheism_religion_adherent:0 "Atheist"
  atheism_religion_adherent_plural:0 "Atheists"
  atheism_religion_desc:0 "Atheism is the religion of those who reject the divine and place their trust in reason, evidence, and human responsibility."
+ atheism_religion_opinion:0 "$atheism_religion_adherent$ Opinion"
+ atheism_opinion:0 "$atheism_adherent$ Opinion"
 
  rf_atheism:0 "Atheism"
+ rf_atheism_adherent:0 "Atheist"
+ rf_atheism_opinion:0 "$rf_atheism_adherent$ Opinion"
  rf_atheism_desc:0 "Religions that reject the divine and explain the world through nature, reason, and human responsibility."
 
  atheist_hostility_doctrine_name:0 "Atheist"
