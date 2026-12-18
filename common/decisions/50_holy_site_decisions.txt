@@ -559,10 +559,14 @@ adopt_holy_site_decision = {
 				limit = { faith = { faith_has_free_holy_site_action_trigger = yes } }
 				multiply = 0
 			}
+			if = {
+				limit = { faith = { religion = religion:atheism_religion } }
+				multiply = 0
+			}
 		}
 	}
 
-	cooldown = { years = holy_site_decision_cooldown_value }
+	cooldown = { years = atheism_holy_site_cooldown_value }
 
 	effect = {
 		root.faith = {

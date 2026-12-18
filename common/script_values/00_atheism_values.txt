@@ -1,0 +1,9 @@
+﻿# Scope: character taking a holy-site decision.
+# Vanilla cooldown, waived for Atheism.
+atheism_holy_site_cooldown_value = {
+	value = holy_site_decision_cooldown_value
+	if = {
+		limit = { faith = { religion = religion:atheism_religion } }
+		value = 0
+	}
+}
