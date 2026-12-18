@@ -1,0 +1,23 @@
+﻿atheism = {
+	main_rite = atheism
+
+	faith_details = {
+		religion = atheism_religion
+		color = { 0.27 0.49 0.68 }
+		icon = atheism
+		graphical_faith = "pagan_gfx"
+	}
+
+	eminent_holy_sites = {
+		alexandria
+		baghdad
+		cordoba
+	}
+
+	holy_sites = {
+		rome
+		constantinople
+		jerusalem
+		toledo
+	}
+}

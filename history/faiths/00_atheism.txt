@@ -1,0 +1,13 @@
+﻿atheism = {
+	867.1.1 = {
+		created = yes
+		main_rite = atheism
+
+		permitted = {
+			tenet_ritual_hospitality
+			tenet_pacifism
+			tenet_communal_possessions
+			tenet_asceticism
+		}
+	}
+}

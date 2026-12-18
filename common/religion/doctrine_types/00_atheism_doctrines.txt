@@ -1,0 +1,46 @@
+﻿atheist_hostility_doctrine = {
+	doctrine_group_type = hostility_group
+	index = 10
+	divergence = 30
+
+	visible = no
+
+	special_parameters = {
+		hostility_levels = {
+			same_religion = astray
+			same_family = astray
+			unrelated = hostile
+		}
+	}
+}
+
+doctrine_atheist = {
+	doctrine_group_type = doctrine_theism
+	index = 2
+	divergence = 75
+
+	icon = "doctrine_atheist"
+
+	piety_cost = {
+		value = faith_doctrine_cost_high
+		if = {
+			limit = { rite_has_doctrine = doctrine_atheist }
+			multiply = faith_unchanged_doctrine_cost_mult
+		}
+	}
+
+	can_pick = {
+		custom_description = {
+			text = incompatible_tenet_bhakti_trigger
+			NOT = { tenet:tenet_bhakti = { is_in_list = selected_doctrines } }
+		}
+		custom_description = {
+			text = incompatible_tenet_household_gods_trigger
+			NOT = { tenet:tenet_household_gods = { is_in_list = selected_doctrines } }
+		}
+	}
+
+	parameters = {
+		no_divine_truth
+	}
+}

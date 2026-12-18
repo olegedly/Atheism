@@ -1,0 +1,236 @@
+﻿atheism_religion = {
+	religion_details = {
+		family = rf_atheism
+		graphical_faith = "pagan_gfx"
+		piety_icon_group = "pagan"
+	}
+
+	main_holy_site = alexandria
+
+	doctrine = atheist_hostility_doctrine
+
+	# Main group
+	doctrine = doctrine_atheist
+	doctrine = doctrine_no_head
+	doctrine = doctrine_gender_equal
+	doctrine = doctrine_pluralism_pluralistic
+	doctrine = doctrine_theocracy_temporal
+
+	# Marriage
+	doctrine = doctrine_monogamy
+	doctrine = doctrine_divorce_allowed
+	doctrine = doctrine_bastardry_legitimization
+	doctrine = doctrine_consanguinity_restricted
+
+	# Crimes
+	doctrine = doctrine_homosexuality_accepted
+	doctrine = doctrine_adultery_men_shunned
+	doctrine = doctrine_adultery_women_shunned
+	doctrine = doctrine_kinslaying_close_kin_crime
+	doctrine = doctrine_deviancy_shunned
+	doctrine = doctrine_witchcraft_accepted
+
+	# Clerical functions
+	doctrine = doctrine_clerical_function_alms_and_pacification
+	doctrine = doctrine_clerical_gender_either
+	doctrine = doctrine_clerical_marriage_allowed
+	doctrine = doctrine_clerical_succession_temporal_appointment
+	doctrine = doctrine_monasticism_absent
+	doctrine = doctrine_sacraments_absent
+
+	# Pilgrimage
+	doctrine = doctrine_pilgrimage_local_rites
+
+	# Funeral tradition
+	doctrine = doctrine_funeral_stoic
+
+	# Coronation tradition
+	doctrine = doctrine_no_anointment
+
+	# Preservation
+	doctrine = doctrine_scriptural
+
+	# Special
+	doctrine = special_doctrine_not_allowed_to_hof
+
+	traits = {
+		virtues = {
+			compassionate = { weight = 25 scale = 1 }
+			just = { weight = 30 scale = 1 }
+			honest = { weight = 20 scale = 1 }
+			diligent = { weight = 15 scale = 1 }
+		}
+		sins = {
+			callous = { weight = 25 scale = 1 }
+			arbitrary = { weight = 20 scale = 1 }
+			deceitful = { weight = 20 scale = 1 }
+			lazy = { weight = 15 scale = 1 }
+		}
+	}
+
+	custom_faith_icons = {
+		atheism
+	}
+
+	holy_order_names = {
+		{ name = "holy_order_faithful_of_highgod" }
+		{ name = "holy_order_warriors_of_the_symbol" }
+		{ name = "holy_order_guardians_of_divinerealm" }
+	}
+
+	localization = {
+		HighGodName = atheism_high_god_name
+		HighGodName2 = atheism_high_god_name_2
+		HighGodNamePossessive = atheism_high_god_name_possessive
+		HighGodNameSheHe = CHARACTER_SHEHE_IT
+		HighGodHerselfHimself = CHARACTER_ITSELF
+		HighGodHerHis = CHARACTER_HERHIS_ITS
+		HighGodNameAlternate = atheism_high_god_name_alternate
+		HighGodNameAlternatePossessive = atheism_high_god_name_alternate_possessive
+
+		# Creator
+		CreatorName = atheism_creator_name
+		CreatorNamePossessive = atheism_creator_name_possessive
+		CreatorSheHe = CHARACTER_SHEHE_IT
+		CreatorHerHis = CHARACTER_HERHIS_ITS
+		CreatorHerHim = CHARACTER_HERHIM_IT
+
+		# HealthGod
+		HealthGodName = atheism_health_god_name
+		HealthGodNamePossessive = atheism_health_god_name_possessive
+		HealthGodSheHe = CHARACTER_SHEHE_IT
+		HealthGodHerHis = CHARACTER_HERHIS_ITS
+		HealthGodHerHim = CHARACTER_HERHIM_IT
+
+		# FertilityGod
+		FertilityGodName = atheism_fertility_god_name
+		FertilityGodNamePossessive = atheism_fertility_god_name_possessive
+		FertilityGodSheHe = CHARACTER_SHEHE_IT
+		FertilityGodHerHis = CHARACTER_HERHIS_ITS
+		FertilityGodHerHim = CHARACTER_HERHIM_IT
+
+		# WealthGod
+		WealthGodName = atheism_wealth_god_name
+		WealthGodNamePossessive = atheism_wealth_god_name_possessive
+		WealthGodSheHe = CHARACTER_SHEHE_IT
+		WealthGodHerHis = CHARACTER_HERHIS_ITS
+		WealthGodHerHim = CHARACTER_HERHIM_IT
+
+		# HouseholdGod
+		HouseholdGodName = atheism_household_god_name
+		HouseholdGodNamePossessive = atheism_household_god_name_possessive
+		HouseholdGodSheHe = CHARACTER_SHEHE_IT
+		HouseholdGodHerHis = CHARACTER_HERHIS_ITS
+		HouseholdGodHerHim = CHARACTER_HERHIM_IT
+
+		# FateGod
+		FateGodName = atheism_fate_god_name
+		FateGodNamePossessive = atheism_fate_god_name_possessive
+		FateGodSheHe = CHARACTER_SHEHE_IT
+		FateGodHerHis = CHARACTER_HERHIS_ITS
+		FateGodHerHim = CHARACTER_HERHIM_IT
+
+		# KnowledgeGod
+		KnowledgeGodName = atheism_knowledge_god_name
+		KnowledgeGodNamePossessive = atheism_knowledge_god_name_possessive
+		KnowledgeGodSheHe = CHARACTER_SHEHE_IT
+		KnowledgeGodHerHis = CHARACTER_HERHIS_ITS
+		KnowledgeGodHerHim = CHARACTER_HERHIM_IT
+
+		# WarGod
+		WarGodName = atheism_war_god_name
+		WarGodNamePossessive = atheism_war_god_name_possessive
+		WarGodSheHe = CHARACTER_SHEHE_IT
+		WarGodHerHis = CHARACTER_HERHIS_ITS
+		WarGodHerHim = CHARACTER_HERHIM_IT
+
+		# TricksterGod
+		TricksterGodName = atheism_trickster_god_name
+		TricksterGodNamePossessive = atheism_trickster_god_name_possessive
+		TricksterGodSheHe = CHARACTER_SHEHE_IT
+		TricksterGodHerHis = CHARACTER_HERHIS_ITS
+		TricksterGodHerHim = CHARACTER_HERHIM_IT
+
+		# NightGod
+		NightGodName = atheism_night_god_name
+		NightGodNamePossessive = atheism_night_god_name_possessive
+		NightGodSheHe = CHARACTER_SHEHE_IT
+		NightGodHerHis = CHARACTER_HERHIS_ITS
+		NightGodHerHim = CHARACTER_HERHIM_IT
+
+		# WaterGod
+		WaterGodName = atheism_water_god_name
+		WaterGodNamePossessive = atheism_water_god_name_possessive
+		WaterGodSheHe = CHARACTER_SHEHE_IT
+		WaterGodHerHis = CHARACTER_HERHIS_ITS
+		WaterGodHerHim = CHARACTER_HERHIM_IT
+
+		PantheonTerm = atheism_pantheon_term
+		PantheonTerm2 = atheism_pantheon_term_2
+		PantheonTerm3 = atheism_pantheon_term_3
+		PantheonTermHasHave = pantheon_term_have
+		GoodGodNames = { atheism_high_god_name atheism_good_god_humanity atheism_knowledge_god_name }
+		DevilName = atheism_devil_name
+		DevilNamePossessive = atheism_devil_name_possessive
+		DevilSheHe = CHARACTER_SHEHE_IT
+		DevilHerHis = CHARACTER_HERHIS_ITS
+		DevilHerselfHimself = CHARACTER_ITSELF
+		EvilGodNames = { atheism_devil_name atheism_evil_god_superstition atheism_evil_god_tyranny }
+		HouseOfWorship = atheism_house_of_worship
+		HouseOfWorship2 = atheism_house_of_worship_2
+		HouseOfWorship3 = atheism_house_of_worship_3
+		HouseOfWorshipPlural = atheism_house_of_worship_plural
+		ReligiousSymbol = atheism_religious_symbol
+		ReligiousSymbol2 = atheism_religious_symbol_2
+		ReligiousSymbol3 = atheism_religious_symbol_3
+		ReligiousText = atheism_religious_text
+		ReligiousText2 = atheism_religious_text_2
+		ReligiousText3 = atheism_religious_text_3
+		ReligiousHeadName = atheism_religious_head_name
+		ReligiousHeadNameFemale = atheism_religious_head_name
+		ReligiousHeadTitleName = atheism_religious_head_title_name
+		DevoteeMale = atheism_devotee
+		DevoteeMalePlural = atheism_devotee_plural
+		DevoteeFemale = atheism_devotee
+		DevoteeFemalePlural = atheism_devotee_plural
+		DevoteeNeuter = atheism_devotee
+		DevoteeNeuterPlural = atheism_devotee_plural
+		PriestMale = atheism_priest
+		PriestMalePlural = atheism_priest_plural
+		PriestFemale = atheism_priest
+		PriestFemalePlural = atheism_priest_plural
+		PriestNeuter = atheism_priest
+		PriestNeuterPlural = atheism_priest_plural
+		AltPriestTermPlural = atheism_priest_plural
+		BishopMale = atheism_high_priest
+		BishopMalePlural = atheism_high_priest_plural
+		BishopFemale = atheism_high_priest
+		BishopFemalePlural = atheism_high_priest_plural
+		BishopNeuter = atheism_high_priest
+		BishopNeuterPlural = atheism_high_priest_plural
+		DivineRealm = atheism_divine_realm
+		DivineRealm2 = atheism_divine_realm_2
+		DivineRealm3 = atheism_divine_realm_3
+		PositiveAfterLife = atheism_afterlife
+		PositiveAfterLife2 = atheism_afterlife_2
+		PositiveAfterLife3 = atheism_afterlife_3
+		NegativeAfterLife = atheism_negative_afterlife
+		NegativeAfterLife2 = atheism_negative_afterlife_2
+		NegativeAfterLife3 = atheism_negative_afterlife_3
+		DeathDeityName = atheism_death_deity_name
+		DeathDeityNamePossessive = atheism_death_deity_name_possessive
+		DeathDeitySheHe = CHARACTER_SHEHE_IT
+		DeathDeityHerHis = CHARACTER_HERHIS_ITS
+		DeathDeityHerHim = CHARACTER_HERHIM_IT
+		WitchGodName = atheism_witch_god_name
+		WitchGodNamePossessive = atheism_witch_god_name_possessive
+		WitchGodHerHis = CHARACTER_HERHIS_ITS
+		WitchGodSheHe = CHARACTER_SHEHE_IT
+		WitchGodHerHim = CHARACTER_HERHIM_IT
+		WitchGodMistressMaster = master
+		WitchGodMotherFather = father
+
+		GHWName = ghw_great_holy_war
+		GHWNamePlural = ghw_great_holy_wars
+	}
+}

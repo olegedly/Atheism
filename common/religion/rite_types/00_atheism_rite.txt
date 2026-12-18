@@ -1,0 +1,12 @@
+﻿atheism = {
+	faith = atheism
+
+	color = { 0.27 0.49 0.68 }
+	icon = atheism
+
+	tenets = {
+		tenet_legalism
+		tenet_adaptive
+		tenet_sanctity_of_nature
+	}
+}
