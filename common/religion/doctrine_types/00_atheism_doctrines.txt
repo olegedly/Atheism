@@ -44,3 +44,15 @@ doctrine_atheist = {
 		no_divine_truth
 	}
 }
+
+# Intrinsic Atheism trait: the faith (and every rite descended from it) may adopt
+# the holy sites of other faiths without needing Adaptability or a shared/syncretic faith.
+special_doctrine_atheism_holy_sites = {
+	doctrine_group_type = atheism_holy_site_access
+	icon = "special_doctrine_default"
+	visible = no
+
+	parameters = {
+		allow_adopt_any_holy_site
+	}
+}

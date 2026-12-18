@@ -52,6 +52,7 @@
 
 	# Special
 	doctrine = special_doctrine_not_allowed_to_hof
+	doctrine = special_doctrine_atheism_holy_sites
 
 	traits = {
 		virtues = {

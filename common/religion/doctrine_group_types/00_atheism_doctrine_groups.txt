@@ -1,0 +1,3 @@
+﻿atheism_holy_site_access = {
+	category = not_creatable
+}

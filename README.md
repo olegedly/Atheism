@@ -7,6 +7,7 @@ A Crusader Kings III mod that introduces **Atheism** as a playable religion of i
 - A new religious family (`rf_atheism`), religion (`atheism_religion`), faith (`atheism`), and main rite (`atheism`).
 - The faith is flagged as created from 867 onward, so it appears in the faith list and the Ruler Designer even before anyone follows it.
 - A custom **Atheist** theism doctrine in the main-group doctrine slot, plus an Atheist-friendly hostility profile.
+- An intrinsic Atheism trait granting `allow_adopt_any_holy_site`, so Atheist rulers can adopt holy sites venerated by other faiths without needing the Adaptability tenet, a shared faith, or syncretism.
 - Existing vanilla doctrines and tenets chosen around reason, law, tolerance, and the natural world.
 - Three eminent holy sites (`alexandria`, `baghdad`, `cordoba`) and four regular holy sites (`rome`, `constantinople`, `jerusalem`, `toledo`).
 - A custom golden atom faith icon and matching doctrine icon.
@@ -61,4 +62,5 @@ localization/english/atheism_l_english.yml
 
 - English localization is the only language included for now.
 - The custom theism doctrine is intentionally pickable by other religions too; it can later be restricted, expanded, or paired with a custom tenet/doctrine suite.
+- Holy-site adoption still uses the normal By God Alone requirements: the ruler must control the site's county, be able to manage the faith's holy sites, have capacity under the religion's holy-site cap, and pay the piety cost/cooldown. Only the "same/shared/syncretic faith" restriction is waived for Atheism.
 - There are no spread mechanics, events, decisions, holy orders, or new holy sites yet.

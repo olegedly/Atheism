@@ -26,6 +26,10 @@
  doctrine_atheist_descriptive_name:0 "Atheism"
  doctrine_atheist_desc:0 "There is no god above the world and no divine will to obey. The universe is governed by natural laws that can be studied and understood, and human beings must build their own moral order from reason, empathy, and shared responsibility."
 
+ atheism_holy_site_access_name:0 "Holy Site Access"
+ special_doctrine_atheism_holy_sites_name:0 "Open Holy Sites"
+ special_doctrine_atheism_holy_sites_desc:0 "Atheism recognizes no faith as holding an exclusive claim to a sacred place. Its adherents may adopt holy sites venerated by other faiths."
+
  atheism_high_god_name:0 "Reason"
  atheism_high_god_name_2:0 "$atheism_high_god_name$"
  atheism_high_god_name_possessive:0 "Reason's"
